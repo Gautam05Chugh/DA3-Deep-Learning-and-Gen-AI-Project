@@ -1,0 +1,4 @@
+{
+  "model": "efficientnet_b0",
+  "img_size": 260
+}
